@@ -1,0 +1,10 @@
+data/
+dados/
+*.csv
+*.xlsx
+*.json
+*.pbix
+*.docx
+__pycache__/
+.venv/
+.env
